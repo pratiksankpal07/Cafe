@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+        nav{
+            display: flex;
+            gap: 25px;
+        }
+        nav a{
+            color: white;
+            text-decoration: none;
+        }
+        .Hero{
+            background-color: aquamarine;
+            padding: 60px,30px;
+            text-align: center;
+        }
+        
+        header{
+            background-color: rgb(31, 2, 2);
+            color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .Menus{
+            flex: 3;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .Menu{
+            background-color: antiquewhite;
+            padding: 25px;
+            border: 1px soild red;
+        }
+        .sidebar{
+            flex: 1px;
+            background-color: rgb(85,232,183);
+            padding: 20px;
+        }
+        footer{
+            background-color: purple;
+            color: black;
+            text-align: center;
+            padding: 20px;
+        }
+        .container{
+            display: flex;
+            gap: 20px;
+            padding: 30px;
+        }
+        .Hero button:hover{
+            background-color: white;
+        }
+        a:hover{
+            color: blueviolet;
+        }
+        
+
+    </style>
+</head>
+<body>
+    <header>
+        <img src="logo of coffee house.avif" style="width: 100px;height: 100px;"alt="logo">
+        <h2>The Coffee House</h2>
+        <nav>
+            <a href="">Home</a>
+            <a href="">Shop</a>
+            <a href="">Location</a>
+            <a href="">Ritual Membership</a>
+            <a href="">Contact Us</a>
+        </nav>
+    </header>
+    <section class="Hero">
+       <img src="cafe image.jpg" style="width:100%;height: 500px;"alt="Cafe">
+    </section>
+    <div class="container">
+        <main class="Menus">
+            <h2>Speciality</h2>
+            <div class="Menu">
+                <h3>Coffee</h3>
+                <img src="coffee image.avif" style="width: 150px;height: 150px;" alt="coffee" >
+                <P>Thik and cold
+                    Certified tasters rate attributes like aroma, flavor, acidity, body, sweetness, balance, and cleanliness on a 100-point
+                </P>
+
+            </div>
+            <div class="Menu">
+                <h3>Pizza</h3>
+                <img src="pizza image.jpg" style="width: 150px;height: 150px;" alt="pizza">
+                <P>Fully Loaded On Vegitables
+                     A thick, pie-like crust built with cheese and fillings layered first and crushed tomatoes on top
+                </P>
+            </div>
+            <div class="Menu">
+                <h3>Burger</h3>
+                <img src="burger image.jpg" style="width:150px;height: 150px;"alt="burger">
+                <P>Fully Loaded on chizzes
+                    unique cooking techniques, bold regional flavors, or upgraded ingredients like Wagyu, stuffed cheese, or artisanal sauces
+                </P>
+            </div>
+        </main>
+        <aside class="sidebar">
+            <h1>MenuList</h1>
+            <br><br>
+            <P>1.Filter Coffee</P>
+            <br><br>
+            <P>2.Pasta</P>
+            <br><br>
+            <P>3.Momos</P>
+            <br><br>
+            <P>4.Avocado Toast</P>
+            <br><br>
+            <P>5.Pancakes & waffles</P>
+            <br><br>
+            <P>6.Smoothie Bowls</P>
+            <br><br>
+            <P>7.Fries & wedges</P>
+            <br><br>
+            <P>8.cakes & Pastries</P>
+            <br><br>
+            <P>9.Viennoiserie & Muffins</P>
+            <br><br>
+            <P>10.Caesar Salad</P>
+            <br><br>
+            <p>11.Grilled Paneer/Tofu bowl</p>
+            <br><br>
+            <p>12.Stuffed Mushrooms</p>
+            <br><br>
+        </aside>
+    </div>
+    <footer>
+        <P>&copy:2026 The coffee House</P>
+    </footer>
+</body>
+</html>
